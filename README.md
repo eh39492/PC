@@ -1,8 +1,8 @@
 # PC
-An extremely basic pc model, made in Onshape for the YSWS voyage.
+An extremely basic pc model, made in Onshape for the YSWS voyage. no ai was used.
 
 # How?
-Download the STEP file and upload it to a slicer to print!!! Then just admire the terrible make quality
+Download the STEP file and upload it to a slicer to print!!! Then just admire the terrible make quality.
 
 
 
